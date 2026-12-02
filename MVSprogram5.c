@@ -1,0 +1,15 @@
+/* Program 5: Calculate the average of three numbers using predefined values */
+#include <stdio.h>
+
+int main(void)
+{
+    int a = 33;
+    int b = 47;
+    int c = 20;
+    float average;
+
+    average = (a + b + c) / 3.0f;
+    printf("Average = %f\n", average);
+
+    return 0;
+}
